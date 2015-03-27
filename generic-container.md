@@ -16,6 +16,7 @@ In a detached container the data structures control structure (Node)
 is detached from them payload (Data). The Nodes only contain a pointer
 to the data itself but no actual data.
 
+![Deatched container](detached1.svg)
     +-Node-+    +-Node-+    +-Node-+    +-Node-+    +-Node-+
     | next +--->| next +--->| next +--->| next +--->| next +--->
     | data +-\  | data +-\  | data +-\  | data +-\  | data +-\
